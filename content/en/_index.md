@@ -38,6 +38,9 @@ content_blocks:
 {{< accordion-item title="LATEST NEWS" show="true" >}}
 
 {{< badge title="7 Dec. 2026" >}}
+* Accommodation and Transportation Summary for each area is available on the [TRANSPORTATION](/travel/transportation).
+
+{{< badge title="7 Dec. 2026" >}}
 
 * Posted event "[Kyoto Takaragaike TrailO](/joint_events/orienteering_in_japan/event3/)" on Orienteering in Japan.
 
