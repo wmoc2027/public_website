@@ -36,11 +36,17 @@
           {{ if $schedules }}
             {{ $first := index $schedules 0 }}
             {{ $start := time.AsTime $first.start }}
+            {{ $isMultiDay := false }}
+            {{ with $first.end }}
+              {{ $end := time.AsTime . }}
+              {{ $isMultiDay = ne ($start.Format "2006-01-02") ($end.Format "2006-01-02") }}
+            {{ end }}
+            {{ $hasRange := or (gt (len $schedules) 1) $isMultiDay }}
             {{ $dateStr := cond $isJa ($start.Format "2006年1月2日") ($start.Format "Jan 2, 2006") }}
             <div class="mb-2 d-flex flex-wrap gap-1">
               <span class="badge bg-primary d-inline-flex align-items-center">
                 {{ partial "assets/icon.html" (dict "icon" "fas calendar-day" "spacing" false) }}
-                <span class="ms-1">{{ $dateStr }}{{ if gt (len $schedules) 1 }} 〜{{ end }}</span>
+                <span class="ms-1">{{ $dateStr }}{{ if $hasRange }}{{ cond $isJa " 〜" " –" }}{{ end }}</span>
               </span>
               {{ with $first.place }}
                 <span class="badge bg-secondary-subtle text-body border d-inline-flex align-items-center">
