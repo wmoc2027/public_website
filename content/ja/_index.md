@@ -37,6 +37,9 @@ content_blocks:
 {{< accordion id="accordion-flush" class="accordion-flush" >}}
 {{< accordion-item title="LATEST NEWS" show="true" >}}
 
+{{< badge title="2026-12-22" >}}
+* [イベントセンター直行バスの運行について](/ja/travel/transportation)を公開しました。
+
 {{< badge title="2026-12-14" >}}
 * [エントリー手順書](/ja/get_started/entry/#エントリー手順書)と[オフィシャルバス情報](/ja/travel/transportation/#公式バスのご案内要予約)を更新しました
 

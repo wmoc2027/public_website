@@ -38,7 +38,7 @@ content_blocks:
 {{< accordion-item title="LATEST NEWS" show="true" >}}
 
 {{< badge title="2026-12-14" >}}
-* [Entry Guide](/get_started/entry/#entry-guide) and [Official Bus Information](/get_started/entry/#entry-guide) have been updated.
+* [Entry Guide](/get_started/entry/#entry-guide) and [Official Bus Information](/travel/transportation/#official-bus-information) have been updated.
 
 {{< badge title="7 Dec. 2026" >}}
 * Accommodation and Transportation Summary for each area is available on the [TRANSPORTATION](/travel/transportation).
