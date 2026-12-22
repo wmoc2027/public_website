@@ -6,7 +6,8 @@ thumbnail: "/image/pre_fuji_title.jpg" # assets/ または static/ 内のパス
 tags: ["Shizuoka", "Fuji"]
 params:
   contact: m-chako@ac.auone-net.jp
-  schedules:
+  document: orienteering_in_japan/evnet2_pre-event_info_202612.pdf
+schedules:
     - start: 2027-05-15T09:00:00+09:00
       end: 2027-05-15T14:00:00+09:00
       title: "Day 1: Sekotsuji east part of Mt.Fuji Chldrens World"

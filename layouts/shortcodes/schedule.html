@@ -70,26 +70,43 @@
   {{ end }}
 
   {{/* ▼ 2. スケジュール一覧 */}}
-  {{ if $schedules }}
-    {{ range $schedules }}
-      {{ $start := time.AsTime .start }}
-      {{ $end := time.AsTime .end }}
-      {{ $itemWeb := .website }}
+{{ if $schedules }}
+  {{ range $schedules }}
+    {{ $start := time.AsTime .start }}
+    {{ $end := time.AsTime .end }}
+    {{ $isSameDay := eq ($start.Format "2006-01-02") ($end.Format "2006-01-02") }}
+    {{ $isSameYear := eq ($start.Format "2006") ($end.Format "2006") }}
+    {{ $itemWeb := .website }}
+    {{ $dateStr := "" }}
+    {{ $timeStr := "" }}
 
-      {{ $dateStr := "" }}
-      {{ $timeStr := "" }}
-      {{ if $isJa }}
-        {{ $weekdays := slice "日" "月" "火" "水" "木" "金" "土" }}
-        {{ $wd := index $weekdays (int ($start.Format "0")) }}
-        {{ $dateStr = printf "%s (%s)" ($start.Format "2006年1月2日") $wd }}
+    {{ if $isJa }}
+      {{ $weekdays := slice "日" "月" "火" "水" "木" "金" "土" }}
+      {{ $startWd := index $weekdays (int ($start.Format "0")) }}
+      {{ $endWd := index $weekdays (int ($end.Format "0")) }}
+      {{ $startDate := printf "%s (%s)" ($start.Format "2006年1月2日") $startWd }}
+
+      {{ if $isSameDay }}
+        {{ $dateStr = $startDate }}
         {{ $timeStr = printf "%s 〜 %s" ($start.Format "15:04") ($end.Format "15:04") }}
       {{ else }}
+        {{ $endDateFormat := cond $isSameYear "1月2日" "2006年1月2日" }}
+        {{ $endDate := printf "%s (%s)" ($end.Format $endDateFormat) $endWd }}
+        {{ $dateStr = printf "%s 〜 %s" $startDate $endDate }}
+        {{ $timeStr = printf "%s 〜 %s" ($start.Format "1月2日 15:04") ($end.Format "1月2日 15:04") }}
+      {{ end }}
+    {{ else }}
+      {{ if $isSameDay }}
         {{ $dateStr = $start.Format "Mon, Jan 2, 2006" }}
         {{ $timeStr = printf "%s – %s" ($start.Format "3:04 PM") ($end.Format "3:04 PM") }}
+      {{ else }}
+        {{ $startFmt := cond $isSameYear "Mon, Jan 2" "Mon, Jan 2, 2006" }}
+        {{ $dateStr = printf "%s – %s" ($start.Format $startFmt) ($end.Format "Mon, Jan 2, 2006") }}
+        {{ $timeStr = printf "%s – %s" ($start.Format "Jan 2, 3:04 PM") ($end.Format "Jan 2, 3:04 PM") }}
       {{ end }}
+    {{ end }}
 
-      {{ $placeName := .place | default $defaultPlace }}
-
+    {{ $placeName := .place | default $defaultPlace }}
       <div class="card mb-3 shadow-sm border-start border-4 border-primary">
         <div class="card-body">
           <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
