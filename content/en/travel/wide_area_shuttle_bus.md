@@ -1,61 +1,53 @@
 ---
-title: WIDE AREA SHUTTLE BUS
+title: Wide-Area Bus
 weight: 14
-description: For those who are unable to book accommodation near the competition venue, we will provide information about the wide-area shuttle bus service from major cities located a moderate distance away to the venue.
+description: Information about wide-area bus services connecting major cities in the surrounding region with competition venues for participants who are unable to secure accommodation near the venues.
 icon: fas bus
 fluid: true
 content_blocks:
   - _bookshop_name: hero
     heading:
-      title: WIDE AREA SHUTTLE BUS
+      title: Wide-Area Bus Information
       align: start
-      content: This is information about shuttle buses connecting cities at medium distances to the venue.
+      content: Information about wide-area bus services connecting surrounding cities with competition venues.
       width: 8
     background:
       backdrop: /image/2022_jwoc_relay1_susana_luzir.jpg
     breadcrumb: true
 ---
 
-During the Games, a wide-area shuttle bus service will operate between major locations (Kinosaki Onsen/Kumihama, Tottori Station, Himeji Station) and the competition venues.
+During the event, wide-area bus services will operate between major transportation hubs (Kinosaki Onsen / Kumihama, Tottori Station, and Himeji Station) and the competition venues. Advance reservation is mandatory, and each route has a capacity of 90 passengers on a first-come, first-served basis.
 
-This service is by advance registration only, with a capacity of 90 passengers per route (first-come, first-served).
+## Operating Dates and Available Plans
 
-## Operating Schedule and Plan Overview
+* **Standard Operating Dates (7 days):** May 21 (Fri) – May 26 (Wed), and May 28 (Fri), 2027
+  * Note: No wide-area bus services will operate on May 27 (Thu), the training day.
+* **Available Plans:**
+  * **Standard Plan (7 days):** Round-trip transportation between each departure location and the competition venues on all operating days.
+  * **Himeji Transfer Plan (Departing from Kinosaki Onsen / Kumihama or Tottori):** Participants will initially stay in the Kinosaki Onsen / Kumihama or Tottori area, then transfer to Himeji after the competition on May 26 (Wed). On May 28 (Fri), participants will use the bus service departing from and returning to Himeji. A seat on the May 28 Himeji bus is also guaranteed.
+  * **Forest-Only Plan (Departing from Himeji Only):** A 4-day plan for participants competing only in the forest events (May 24–26 and 28).
 
-* Basic Operating Days (7 days total): May 21st (Fri) - May 26th (Wed), May 28th (Fri), 2027
+## Fare Table (Per Person)
 
-    There will be no service on May 27th (Thu), the training day for this wide-area bus.
-
-* Selectable Plans:
-
-    * Standard Plan (7 days total): Round trip between each departure/arrival point and the venue for the entire duration.
-    * Himeji Transfer Plan (Kinosaki Onsen/Kumihama / Tottori Departure): The first half of the trip will be based in Kinosaki Onsen/Kumihama or Tottori, with travel to Himeji after the competition on May 26th (Wed), and a Himeji departure/arrival flight on May 28th (Fri) (a seat on the May 28th Himeji flight will also be reserved).
-    * Forest-Only Plan (Himeji Departure Only): A 4-day plan for those participating only in the Forest event (May 24th-26th, 28th).
-
-## Fare per person
-
-
-| Departure / Route | Plan Details | Early Bird Rate (Until Dec 31, 2026) | Regular Rate (From Jan 1 2027 To Feb 28 2027) |
+| Departure Location / Route | Plan | Early Bird Fare (Until Dec. 31, 2026) | Regular Fare (Jan. 1 – Feb. 28, 2027) |
 | :--- | :--- | :---: | :---: |
-| **Kinosaki Onsen / Kumihama** | Standard Plan (All 7 days) | 42,000 JPY | 48,000 JPY |
-| **Kinosaki Onsen / Kumihama** | Himeji Transfer Plan (Return on May 26 & Depart/Arrive Himeji on May 28) | 45,000 JPY | 51,000 JPY |
-| **Tottori Station** | Standard Plan (All 7 days) | 42,000 JPY | 48,000 JPY |
-| **Tottori Station** | Himeji Transfer Plan (Return on May 26 & Depart/Arrive Himeji on May 28) | 45,000 JPY | 51,000 JPY |
-| **Himeji Station** | Standard Plan (All 7 days) | 50,000 JPY | 56,000 JPY |
-| **Himeji Station** | Forest Limited Plan (4 days: May 24–26, 28) | 32,000 JPY | 37,000 JPY |
+| **Kinosaki Onsen / Kumihama** | Standard Plan (7 days) | ¥42,000 | ¥48,000 |
+| **Kinosaki Onsen / Kumihama** | Himeji Transfer Plan (May 26 return trip & May 28 from Himeji) | ¥45,000 | ¥51,000 |
+| **Tottori Station** | Standard Plan (7 days) | ¥42,000 | ¥48,000 |
+| **Tottori Station** | Himeji Transfer Plan (May 26 return trip & May 28 from Himeji) | ¥45,000 | ¥51,000 |
+| **Himeji Station** | Standard Plan (7 days) | ¥50,000 | ¥56,000 |
+| **Himeji Station** | Forest-Only Plan (4 days: May 24–26 and 28) | ¥32,000 | ¥37,000 |
 
 ## Registration
 
-* **How to Apply:** Please submit your entry via IOF Eventor. (See the image below)
-* **Early Bird Deadline:** Thursday, December 31, 2026, at 23:59 (JST)
-* **Final Registration Deadline:** Sunday, February 28, 2027, at 23:59 (JST)
-  * *Note: Registration will close before the deadline once the capacity (90 passengers per route) is reached.*
-* **Timetable:** Detailed operating schedules for each route will be announced on the official event website after the registration deadline. Buses will operate on a schedule that arrives in time for the first start (top start).
+* **How to Register:** Please register through IOF Eventor (see the illustration below).
+* **Early Bird Deadline:** December 31 (Thu), 2026, at 23:59 (Japan Standard Time / JST)
+* **Final Registration Deadline:** February 28 (Sun), 2027, at 23:59 (Japan Standard Time / JST)
+  * Registration will close earlier if the capacity of 90 passengers per route is reached.
+* **Timetable:** Detailed operating schedules for each route will be announced on the official event website after the registration deadline. Buses will be scheduled to arrive in time for the first start.
 
-![](image/wide_area_bus_register.png)
+## Cancellation and Refund Policy
 
-## Cancellation Policy & Refunds
-
-* **If a seat cannot be secured due to full capacity:** A full refund of the amount paid will be issued without any fees, regardless of the reason.
-* **Cancellation due to participant's convenience (until February 28, 2027, at 23:59 JST):** A refund will be issued after deducting a 10% cancellation fee from the amount paid.
-* **Cancellation on or after Monday, March 1, 2027:** No refunds will be issued for cancellations made for the participant's convenience.
+* **If a Seat Cannot Be Secured Due to Full Capacity:** All payments will be refunded in full, without any fees, regardless of the reason.
+* **Cancellation by Participants (Until February 28, 2027, at 23:59 JST):** A refund will be issued after deducting a cancellation fee of 10% of the amount paid.
+* **Cancellations on or After March 1 (Mon), 2027:** No refunds will be provided for cancellations made at the participant's request.

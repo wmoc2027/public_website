@@ -20,170 +20,44 @@ content_blocks:
 
 WMG/WMOC2027 provides several transportation services for event participants.
 
-As routes, purposes, and reservation procedures vary, please check the following overview to find the most suitable transportation option.
+As routes, purposes, and reservation procedures differ, please review the following overview before using these services.
 
 ### Main Transportation Options
 
 | Transportation | Main Route | Operating Dates | Advance Reservation |
 |---|---|---|---|
 | ① EC Shuttle Bus | JR Kasumi Station – Event Center | May 20–21 | Not required |
-| ② Local Official Bus | JR stations, accommodation facilities, and competition venues | May 20–28 | Required |
-| ③ Regional Bus | Kinosaki, Tottori, and Himeji – Competition venues | May 21–26, 28 | Required |
-| ④ Direct Bus to the Event Center | Shin-Osaka Bus Terminal – Event Center | May 20–21 | Required |
+| ② Direct Bus to Event Center | Shin-Osaka Bus Terminal – Event Center | May 20–21 | Required |
+| ③ Local Official Bus | JR stations / Accommodation – Competition venues | May 20–28 | Required |
+| ④ Wide-Area Bus | Kinosaki / Tottori / Himeji – Competition venues | May 21–26, 28 | Required |
 | ⑤ Public Transportation | JR trains, local buses, etc. | See operators' websites | See operators' websites |
 
 ---
 
-## Event Bus Services
+## Event-Related Bus Services
 
 ### ① EC Shuttle Bus (Free / No Reservation Required)
 
-A free shuttle bus connects JR Kasumi Station and the Event Center (Kasumi B&G Marine Center).
+This free shuttle bus connects JR Kasumi Station and the Event Center (Kasumi B&G Marine Center).
 
-Participants can use this service to travel to the Event Center for event registration.
+Participants can use this service when traveling to the Event Center for event registration.
 
 | Item | Details |
 |---|---|
 | Route | JR Kasumi Station – Event Center |
 | Operating Dates | May 20 (Thu) and 21 (Fri), 2027 |
-| Schedule | Operates in coordination with JR train arrival times |
+| Timetable | Operates in coordination with JR train arrival times |
 | Fare | Free |
 | Advance Reservation | Not required |
-| Operator | Orienteering Competition Organizing Committee |
+| Operator | Orienteering Competition Executive Committee |
 
 ---
 
-### ② Local Official Bus (Reservation Required)
+### ② Direct Bus to Event Center (Reservation Required)
 
-The Orienteering Competition Organizing Committee operates official buses connecting JR railway stations, accommodation facilities, and competition venues.
+In conjunction with WMG/WMOC2027, Zentan Bus will operate a direct bus service from Shin-Osaka to the Event Center (Kasumi B&G Marine Center).
 
-This service provides transportation within the host municipalities of Yabu City, Kami Town, and Kamikawa Town in Hyogo Prefecture.
-
-| Item | Details |
-|---|---|
-| Service Area | Yabu City, Kami Town, and Kamikawa Town |
-| Routes | JR railway stations, accommodation facilities, and competition venues |
-| Operating Dates | May 20–28, 2027 |
-| Reservation | Via IOF Eventor |
-| Reservation Deadline | February 28 (Sun), 2027, 23:59 (JST) |
-| Operator | Orienteering Competition Organizing Committee |
-
-#### Bus Fares
-
-<div class="col-lg-6 col-sm-12">
-
-| Ticket Type | Fare |
-|---|---:|
-| All Days | JPY 15,000 |
-| Sprint Only (3 days) | JPY 7,000 |
-| Forest Only (5 days) | JPY 10,000 |
-
-</div>
-
-#### Bus Routes
-
-Official buses mainly depart from JR Yoka Station and JR Kasumi Station, stopping at locations including:
-
-- Roadside Station Yoka Tajima-no-Kura
-- Hachikita
-- Roadside Station Muraoka Farm Garden
-- Hachikita Tourism Association
-- Hachi Kogen Exchange Promotion Centre
-
-Bus routes vary depending on the competition day.
-
-As schedules depend on accommodation locations, detailed timetables will be announced on the event website after the reservation deadline.
-
-Participants may be assigned to specific buses according to their start times on competition days.
-
-#### Operational Notes
-
-Please note the following conditions regarding the official bus service:
-
-- Use of the official bus service is limited to participants who have registered in advance.
-- On competition days, the first bus will be scheduled to arrive at the competition venue 60 to 90 minutes before the start of the race.
-- Buses will depart at their scheduled times.
-- If the number of participants on a designated bus exceeds its capacity, additional buses will be provided.
-
-Please note that official bus schedules are subject to change.
-
-#### Official Bus Routes (PDF)
-
-{{< fas file-pdf fa-2xl >}}
-{{< pdf-modal
-    file="/Transportation within the competition host region_Ver2.pdf"
-    title="Official Bus Routes"
-    id="official_bus_route"
->}}
-
-#### Transportation Information by Accommodation Area (PDF)
-
-**For participants staying in the Yoka and Yabu areas or using JR Yoka Station**
-
-{{< fas file-pdf fa-2xl >}}
-{{< pdf-modal
-    file="/OfficialBusInformation_Yoka_1212(en).pdf"
-    title="Yoka and Yabu Area Transportation Information"
-    id="OfficialBusInformation_Yoka_1212(en)"
->}}
-
-**For participants staying in the Hachi Kogen area**
-
-{{< fas file-pdf fa-2xl >}}
-{{< pdf-modal
-    file="/OfficialBusInformation_HachiKogen_1212(en).pdf"
-    title="Hachi Kogen Area Transportation Information"
-    id="OfficialBusInformation_HachiKogen_1212(en)"
->}}
-
-**For participants staying in the Kasumi area or using JR Kasumi Station**
-
-{{< fas file-pdf fa-2xl >}}
-{{< pdf-modal
-    file="/OfficialBusInformation_Kasumi_1212(en).pdf"
-    title="Kasumi Area Transportation Information"
-    id="OfficialBusInformation_Kasumi_1212(en)"
->}}
-
-**For participants staying in the Ojiro and Hachikita areas, Kami Town**
-
-{{< fas file-pdf fa-2xl >}}
-{{< pdf-modal
-    file="/OfficialBusInformation_HachiKita_1212(en).pdf"
-    title="Ojiro and Hachikita Area Transportation Information"
-    id="OfficialBusInformation_HachiKita_1212(en)"
->}}
-
----
-
-### ③ Regional Bus (Reservation Required)
-
-As accommodation facilities within the host municipalities are limited, the Japan Orienteering Association (JOA) is planning regional bus services for participants staying in surrounding cities.
-
-These buses will operate from Kinosaki, Tottori, and Himeji to the competition venues.
-
-| Item | Details |
-|---|---|
-| Departure Areas | Kinosaki, Tottori, and Himeji |
-| Routes | Each departure area – Competition venues |
-| Operating Dates | May 21–26 and 28, 2027 |
-| Fare | To be announced separately |
-| Advance Reservation | Required |
-| Organized by | Japan Orienteering Association (JOA) |
-
-For more information, please visit the following page.
-
-{{< button icon="fas bus" cue=false order="last" href="/travel/wide_area_shuttle_bus" >}}
-    REGIONAL BUS INFORMATION
-{{< /button >}}
-
----
-
-### ④ Direct Bus to the Event Center (Reservation Required)
-
-To coincide with WMG/WMOC2027, Zentan Bus will operate a direct bus service from Shin-Osaka to the Event Center (Kasumi B&G Marine Center).
-
-This service operates **one-way only, from Shin-Osaka to Kasumi**.
+This service operates only in the outbound direction from Shin-Osaka to Kasumi.
 
 | Item | Details |
 |---|---|
@@ -191,11 +65,126 @@ This service operates **one-way only, from Shin-Osaka to Kasumi**.
 | Operating Dates | May 20 (Thu) and 21 (Fri), 2027 |
 | Departure Times | May 20 (Thu) 11:00<br>May 21 (Fri) 10:00 |
 | Travel Time | Approximately 2.5–3 hours |
-| Fare | Under consideration (up to JPY 8,000) |
-| Reservation | Through Zentan Bus (details under consideration) |
+| Fare | Under consideration (up to ¥8,000) |
+| Reservation Method | Zentan Bus (details under consideration) |
 | Bus Operator | Zentan Bus |
 
-**Note: The WMG2027 JR Kansai Wide Area Pass cannot be used for this bus service.**
+**Note: The JR Kansai Wide Area Pass cannot be used for this bus service.**
+
+---
+
+### ③ Local Official Bus (Reservation Required)
+
+The Orienteering Competition Executive Committee operates buses connecting JR railway stations, accommodation facilities, and competition venues.
+
+These buses can be used for transportation within Yabu City, Kami Town, and Kamikawa Town, where the competitions will be held.
+
+| Item | Details |
+|---|---|
+| Service Areas | Yabu City, Kami Town, Kamikawa Town |
+| Routes | JR railway stations / Accommodation / Competition venues |
+| Operating Dates | May 20–28, 2027 |
+| Reservation Method | IOF Eventor |
+| Reservation Deadline | February 28 (Sun), 2027, 23:59 |
+| Operator | Orienteering Competition Executive Committee |
+
+#### Fares
+
+<div class="col-lg-6 col-sm-12">
+
+| Pass Type | Fare |
+|---|---:|
+| Entire Event | ¥15,000 |
+| Sprint Only (3 days) | ¥7,000 |
+| Forest Only (5 days) | ¥10,000 |
+
+</div>
+
+#### Bus Routes
+
+The official buses mainly depart from and arrive at JR Yoka Station and JR Kasumi Station, with stops including the following locations:
+
+- Roadside Station Yoka Tajima-no-Kura
+- Roadside Station Hachikita
+- Roadside Station Muraoka Farm Garden
+- Hachikita Tourism Association (Hachikita Accommodation Area)
+- Hachi Kogen Exchange Promotion Center (Hachikita Accommodation Area)
+
+Bus routes vary depending on the competition day.
+
+As departure times depend on the location of accommodation facilities, timetables will be announced on the event website after the reservation deadline.
+
+Depending on the departure time on the competition day, participants may be assigned to specific buses.
+
+#### Official Bus Routes (PDF)
+
+{{< fas file-pdf fa-2xl >}}
+{{< pdf-modal
+    file="/OfficialBusInformation_1212(ja).pdf"
+    title="Official Bus Routes"
+    id="OfficialBusInformation_1212(ja)"
+>}}
+
+#### Transportation Information by Accommodation Area (PDF)
+
+**For participants staying in the Yoka / Yabu area or using JR Yoka Station**
+
+{{< fas file-pdf fa-2xl >}}
+{{< pdf-modal
+    file="/OfficialBusInformation_Yoka_1212(ja).pdf"
+    title="Yoka / Yabu Area Transportation Information"
+    id="OfficialBusInformation_Yoka_1212(ja)"
+>}}
+
+**For participants staying in the Hachi Kogen area**
+
+{{< fas file-pdf fa-2xl >}}
+{{< pdf-modal
+    file="/OfficialBusInformation_HachiKogen_1212(ja).pdf"
+    title="Hachi Kogen Area Transportation Information"
+    id="OfficialBusInformation_HachiKogen_1212(ja)"
+>}}
+
+**For participants staying in the Kasumi area or using JR Kasumi Station**
+
+{{< fas file-pdf fa-2xl >}}
+{{< pdf-modal
+    file="/OfficialBusInformation_Kasumi_1212(ja).pdf"
+    title="Kasumi Area Transportation Information"
+    id="OfficialBusInformation_Kasumi_1212(ja)"
+>}}
+
+**For participants staying in the Hachikita Guesthouse Area**
+
+{{< fas file-pdf fa-2xl >}}
+{{< pdf-modal
+    file="/OfficialBusInformation_HachiKita_1212(ja).pdf"
+    title="Hachikita Guesthouse Area Transportation Information"
+    id="OfficialBusInformation_HachiKita_1212(ja)"
+>}}
+
+---
+
+### ④ Wide-Area Bus (Reservation Required)
+
+As accommodation facilities within the competition area are limited, the Japan Orienteering Association (JOA) is planning wide-area bus services for participants staying in surrounding cities.
+
+These buses will operate from Kinosaki, Tottori, and Himeji to the competition venues.
+
+| Item | Details |
+|---|---|
+| Departure / Arrival Hubs | Kinosaki, Tottori, Himeji |
+| Routes | Each hub – Competition venues |
+| Operating Dates | May 21–26 and 28, 2027 |
+| Fare | To be determined separately |
+| Advance Reservation | Required |
+| Planned by | Japan Orienteering Association (JOA) |
+
+Please see the following page for details.
+
+{{< button icon="fas bus" cue=false order="last" href="/en/travel/wide_area_shuttle_bus" >}}
+    Wide-Area Bus Information
+{{< /button >}}
 
 ---
 
@@ -203,13 +192,13 @@ This service operates **one-way only, from Shin-Osaka to Kasumi**.
 
 ### JR Trains and Local Buses
 
-JR trains and local buses are available for travel from the Kansai region to the event area.
+JR trains and local buses are available for travel from the Kansai region to the competition area.
 
-Local bus services operated by Zentan Bus provide access to accommodation areas.
+Local bus services operated by Zentan Bus are available for transportation to accommodation areas.
 
-However, **regular local bus services do not provide direct access to the orienteering competition venues**.
+However, regular local buses do not provide direct access to the orienteering competition venues.
 
-Participants are advised to use the Local Official Bus or other event transportation services to reach the competition venues.
+Please use the Local Official Bus or other event-related transportation services to reach the competition venues.
 
 #### Public Transportation Access Map
 
@@ -219,8 +208,8 @@ Participants are advised to use the Local Official Bus or other event transporta
 
 {{< fas file-pdf fa-2xl >}}
 {{< pdf-modal
-    file="/EN_Public_transportation1113.pdf"
-    title="Download Public Transportation Information (PDF)"
+    file="/JP_Public_transportation1113.pdf"
+    title="Download Public Transportation Information PDF"
     id="Public_Transportation"
 >}}
 
@@ -228,25 +217,25 @@ Participants are advised to use the Local Official Bus or other event transporta
 
 ### JR Kansai Wide Area Pass
 
-JR offers a special transportation pass for WMG participants, the **WMG2027 JR Kansai Wide Area Pass**.
+This section provides information about the "WMG2027 JR Kansai Wide Area Pass," a special transportation pass offered by JR for WMG participants.
 
-Covering a wide area of the Kansai region, this pass is convenient for travel from Kansai International Airport (KIX), access to the Event Center and accommodation areas from the Kansai region, and travel after the competitions.
+Covering the entire Kansai region, this pass is convenient for travel from Kansai International Airport (KIX), transportation from the Kansai region to the Event Center and accommodation areas, and travel after the event.
 
-For more details, please visit the following information page.
+Please see the following page for details.
 
-{{< button icon="fas train" cue=false order="last" href="/travel/jr_transport_pass" >}}
-    WMG2027 JR KANSAI WIDE AREA PASS
+{{< button icon="fas train" cue=false order="last" href="/en/travel/jr_transport_pass" >}}
+    WMG2027 JR Kansai Wide Area Pass Information
 {{< /button >}}
 
 ---
 
-## Distance from the Competition Venue to the Start Area
+## Walking Distances from Venues to Start Areas
 
-**Walking time to the starting area (in minutes)**
+**Estimated Walking Time to Start Areas (minutes)**
 
-| Date | Event and Arena | Parking~Arena | Bus stop~Arena | Arena~Start |
+| Date | Competition / Venue | Parking – Venue | Bus Stop – Venue | Venue – Start Area |
 | :--- | :--- | :--- | :--- | :--- |
-| 22,23 May | Sprint: Qualification, Final<br>Shiokaze Park | 30<br>10 (Only for elderly) | 10 | 10 (All classes) |
-| 25 May | Forest: Qualification<br>Higashi Hachibuse Kogen | 10 | 10 | 10 (All classes) |
-| 26 May | Middle Final<br>Uwano Kogen | 10 | 10 | 40 (M35-60, W35-45)<br>15 (Other classes) |
-| 28 May | Long Final<br>Mineyama Kogen | 10 | 10 | 10 (All classes) |
+| May 22–23 | Sprint: Qualification / Final<br>Kasumi District, Shiokaze Koen | 30<br>10 (Seniors only) | 10 | 10 (All classes) |
+| May 25 | Forest: Qualification<br>Higashi-Hachibuse Kogen Lodge Kaneichiya | 10 | 10 | 10 (All classes) |
+| May 26 | Forest: Middle Final<br>Uwano Kogen Outdoor Education Center | 10 | 10 | 40 (M35–60, W35–45)<br>15 (Other classes) |
+| May 28 | Forest: Long Final<br>Mineyama Kogen Ski Resort | 10 | 10 | 10 (All classes) |
